@@ -100,7 +100,7 @@ server {
     index index.html;
     
     # HSTS
-	add_header Strict-Transport-Security "max-age=31536000";
+    add_header Strict-Transport-Security "max-age=31536000";
 
     location / {
         # fall back to SPA
@@ -116,7 +116,7 @@ server {
         proxy_pass http://backend;
         proxy_buffering on;
         proxy_redirect off;
-		# Note: /api/ does not contain socket.io yet, but this may change in future
+	# Note: /api/ does not contain socket.io yet, but this may change in future
         proxy_http_version 1.1;
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection $connection_upgrade;
@@ -127,7 +127,7 @@ server {
     }
 
     location /media/stream/ {
-		# Location to your storage folder on your disk
+	# Location to your storage folder on your disk
         alias /storage/;
         add_header Strict-Transport-Security "max-age=31536000";
         add_header Cache-Control "public, max-age=31536000, immutable";
@@ -135,7 +135,7 @@ server {
     }
 
     location /media/download/ {
-		# Location to your storage folder on your disk
+	# Location to your storage folder on your disk
         alias /storage/;
         add_header Strict-Transport-Security "max-age=31536000";
         add_header Cache-Control "public, max-age=31536000, immutable";
@@ -145,7 +145,7 @@ server {
 
     location /socket.io {
         proxy_set_header Upgrade $http_upgrade;
-           proxy_set_header Connection "upgrade";
+        proxy_set_header Connection "upgrade";
         proxy_http_version 1.1;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
         proxy_set_header Host $host;
