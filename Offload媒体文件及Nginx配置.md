@@ -52,7 +52,7 @@ https://example.com/media/download/VoiceWork/RJ123456/01.mp3
 /storage/VoiceWork/RJ123456/01.mp3
 ```
 
-修改配置文件请尽量让`offloadStreamPath`和`offloadDownloadPath`以`/media/`，原因是如果你使用PWA，Service Worker里设置了除外路径`/api/`和`/media/`，使用其它路径某些情况下（比如浏览器新窗口打开）会导致Service Worker拦截路径显示404。
+修改配置文件请尽量让`offloadStreamPath`和`offloadDownloadPath`以`/media/`开头，原因是如果你使用PWA，Service Worker里设置了除外路径`/api/`和`/media/`，使用其它路径某些情况下（比如浏览器新窗口打开）会导致Service Worker拦截路径显示404。
 
 3. 配置Nginx。以Ubuntu为例，新建文件`/etc/nginx/site-available/kikoeru.conf`，写入以下内容：
 
