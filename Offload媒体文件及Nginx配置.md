@@ -75,9 +75,9 @@ server {
     listen [::]:80;
     server_name kikoeru.com;
     root /location/to/your/source/code/kikoeru-express/dist;
-	# If you are using Let's Encrypt
+    # If you are using Let's Encrypt
     location /.well-known/acme-challenge/ { allow all; }
-	# Redirect to HTTPS
+    # Redirect to HTTPS
     location / { return 301 https://$host$request_uri; }
 }
 
