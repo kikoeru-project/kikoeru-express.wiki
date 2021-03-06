@@ -4,8 +4,8 @@
 目前默认情况下Express Server既负责API，又负责媒体文件，由于Javascript实际上是单线程的，当负载较高（非个人用）的情况下对服务器压力很大。v0.6.0 RC 5提供一个offload功能用来解决这个问题，可以不再使用Express来提供媒体文件，~~而是302重定向到指定的路由~~**目前已经重构，使用由后端分发的路由**。这样如果有Nginx等提供这些媒体路由里的静态文件，就可以极大提高负载能力。offload以后Kikoeru主程序就可以只负责API路由。  
 
 ## 2021-03-06 更新
-后端commit 159af8486d63f9e63344e58daf7cb619eb29117e
-前端commit f2a3552f3b55bd491165c2303f2f8918e52cc7e8
+后端commit [159af84](https://github.com/umonaca/kikoeru-express/commit/159af8486d63f9e63344e58daf7cb619eb29117e)  
+前端commit [f2a3552](https://github.com/umonaca/kikoeru-quasar/commit/5931ff56b51bd0b4540a88c2436f43ee589aba5d)  
 增加两个设置项，今后前端将使用后端发送的路由。不过后端仍然保留在offload开启时的302跳转。
 ```
   mediaStreamBaseUrl: '/api/media/stream/',
