@@ -5,7 +5,7 @@
 
 ## 2021-03-06 更新
 后端commit [159af84](https://github.com/umonaca/kikoeru-express/commit/159af8486d63f9e63344e58daf7cb619eb29117e)  
-前端commit [f2a3552](https://github.com/umonaca/kikoeru-quasar/commit/5931ff56b51bd0b4540a88c2436f43ee589aba5d)  
+前端commit [f2a3552](https://github.com/umonaca/kikoeru-quasar/commit/f2a3552f3b55bd491165c2303f2f8918e52cc7e8)  
 增加两个设置项，今后前端将使用后端发送的路由。不过后端仍然保留在offload开启时的302跳转。
 ```
   mediaStreamBaseUrl: '/api/media/stream/',
